@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Lizzo Juice Virus",
+  "version": "1.0",
+  "description": "Blame it on my juice!",
+  "content_scripts": [
+    {
+      "matches": ["*://*://*"],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["lizzo.png"],
+      "matches": ["*://*://*"]
+    }
+  ]
+}

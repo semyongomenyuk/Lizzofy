@@ -24,6 +24,6 @@ A completely free meme browser extension that brings total **Lizzofication** to 
 ---
 
 ## 📊 Technical Highlights
-* **Anti-Bypass System:** The script scans the webpage every single second. Even if YouTube dynamically loads new videos as you scroll, they get infected instantly.
+* **Anti-Bypass System:** The script scans the webpage every 2 seconds. Even if YouTube dynamically loads new videos as you scroll, they get infected instantly.
 * **0% Paywalls:** Chrome Web Store developers wanted a $5 registration fee, but this project runs on pure open-source capitalism, so it is strictly free forever.
 
